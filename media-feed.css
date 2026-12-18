@@ -1,0 +1,24 @@
+/* First-party media feed */
+.owned-feed{--card:#fff;--line:#ddd;--ink:#141414;--muted:#555;--media:#f2f2f2;--accent:#111;color:var(--ink)}
+.owned-feed[data-theme="theo"]{--card:#0b263e;--line:#406e91;--ink:#fff;--muted:#c1d5e7;--media:#061427;--accent:#ff8298}
+.owned-feed[data-theme="cv"]{background:#fff;border-top:1px solid #e5e5e5;padding:clamp(46px,6vw,90px) 22px;text-align:left;font-family:'DM Sans',Arial,sans-serif}
+.owned-feed[data-theme="cv"] .owned-feed-inner{max-width:1200px;margin:0 auto}
+.owned-feed .owned-feed-heading{margin:0 0 18px}
+.owned-feed[data-theme="cv"] .owned-feed-heading{font:600 clamp(20px,2.1vw,23px)/1.25 'DM Sans',Arial,sans-serif;letter-spacing:2px;text-align:center;margin:0 0 30px}
+.owned-feed .owned-feed-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,26px);align-items:start}
+.owned-feed .owned-feed-card{min-width:0;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.owned-feed[data-theme="theo"] .owned-feed-card{border-radius:12px;box-shadow:0 8px 20px #0003}
+.owned-feed .owned-feed-media{aspect-ratio:9/16;background:var(--media);overflow:hidden}
+.owned-feed .owned-feed-media img,.owned-feed .owned-feed-media video{display:block;width:100%;height:100%;object-fit:contain}
+.owned-feed .owned-feed-media video{background:#000}
+.owned-feed .owned-feed-card-copy{padding:16px 17px 19px}
+.owned-feed .owned-feed-date{display:block;color:var(--muted);font-size:14px;line-height:1.4;margin:0 0 8px}
+.owned-feed .owned-feed-caption{margin:0;font:inherit;font-size:16px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.owned-feed .owned-feed-empty{grid-column:1/-1;margin:0;text-align:center;padding:30px 18px;border:1px solid var(--line);font-size:16px;line-height:1.5;color:var(--muted)}
+.owned-feed .owned-feed-more{display:block;margin:28px auto 0;padding:12px 24px;border:1px solid var(--accent);background:transparent;color:var(--accent);font:inherit;font-weight:600;font-size:16px;cursor:pointer}
+.owned-feed .owned-feed-more:hover{background:var(--accent);color:var(--card)}
+.owned-feed .owned-feed-more:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.owned-feed .owned-feed-more[hidden]{display:none}
+.owned-feed .owned-feed-error{padding:16px;color:var(--muted);font-size:16px;line-height:1.5}
+@media(max-width:840px){.owned-feed .owned-feed-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.owned-feed .owned-feed-grid{grid-template-columns:1fr;max-width:420px;margin:0 auto}.owned-feed .owned-feed-card-copy{padding:14px 15px 17px}}
